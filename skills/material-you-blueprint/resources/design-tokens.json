@@ -1,0 +1,171 @@
+{
+  "$schema": "https://design-tokens.org/schema.json",
+  "meta": {
+    "name": "material-you-blueprint",
+    "version": "1.0.0",
+    "source": "Derived from Google's Now in Android Material 3 Case Study (CC BY 4.0)",
+    "notes": "Seeded from #8C4190 with altered neutral surfaces (#FCFCFC light / #201A1B dark) and bold-upgraded Roboto title/label tokens."
+  },
+  "color": {
+    "seed": "#8C4190",
+    "key": {
+      "primary": "#8C4190",
+      "secondary": "#FF8456",
+      "tertiary": "#B3E9FF",
+      "error": "#BA1A1A",
+      "neutral": "#201A1B",
+      "neutralVariant": "#665B63"
+    },
+    "sys": {
+      "light": {
+        "primary": "#8B418F",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#FFD6FA",
+        "onPrimaryContainer": "#36003C",
+        "secondary": "#A23F16",
+        "onSecondary": "#FFFFFF",
+        "secondaryContainer": "#FFDBCF",
+        "onSecondaryContainer": "#380D00",
+        "tertiary": "#006780",
+        "onTertiary": "#FFFFFF",
+        "tertiaryContainer": "#B8EAFF",
+        "onTertiaryContainer": "#001F28",
+        "error": "#BA1A1A",
+        "onError": "#FFFFFF",
+        "errorContainer": "#FFDAD6",
+        "onErrorContainer": "#410002",
+        "background": "#FCFCFC",
+        "onBackground": "#201A1B",
+        "surface": "#FCFCFC",
+        "onSurface": "#201A1B",
+        "surfaceVariant": "#EDDEE8",
+        "onSurfaceVariant": "#4D444C",
+        "outline": "#7F747C",
+        "inverseSurface": "#362F30",
+        "inverseOnSurface": "#FAEEEF",
+        "inversePrimary": "#FFA9FE",
+        "surfaceTint": "#8B418F",
+        "shadow": "#000000"
+      },
+      "dark": {
+        "primary": "#FFA9FE",
+        "onPrimary": "#560A5D",
+        "primaryContainer": "#702776",
+        "onPrimaryContainer": "#FFD6FA",
+        "secondary": "#FFB59B",
+        "onSecondary": "#5B1A00",
+        "secondaryContainer": "#812800",
+        "onSecondaryContainer": "#FFDBCF",
+        "tertiary": "#5DD5FC",
+        "onTertiary": "#003544",
+        "tertiaryContainer": "#004D61",
+        "onTertiaryContainer": "#B8EAFF",
+        "error": "#FFB4AB",
+        "onError": "#690005",
+        "errorContainer": "#93000A",
+        "onErrorContainer": "#FFDAD6",
+        "background": "#201A1B",
+        "onBackground": "#ECDFE0",
+        "surface": "#201A1B",
+        "onSurface": "#ECDFE0",
+        "surfaceVariant": "#4D444C",
+        "onSurfaceVariant": "#D0C3CC",
+        "outline": "#998D96",
+        "inverseSurface": "#ECDFE0",
+        "inverseOnSurface": "#201A1B",
+        "inversePrimary": "#8B418F",
+        "surfaceTint": "#FFA9FE",
+        "shadow": "#000000"
+      }
+    },
+    "gradients": {
+      "primarySecondary": {
+        "type": "linear",
+        "stops": [
+          { "position": 0, "color": "#FFA8FF" },
+          { "position": 1, "color": "#FF8B5E" }
+        ]
+      },
+      "tertiaryPrimary": {
+        "type": "linear",
+        "stops": [
+          { "position": 0, "color": "#5DD5FC" },
+          { "position": 1, "color": "#FFA9FE" }
+        ]
+      },
+      "screenBackdropLight": {
+        "base": "sys.light.inverseOnSurface",
+        "overlayOpacity": 0.5,
+        "topLayer": { "color": "sys.light.inverseOnSurface", "fadeStart": 0.0, "fadeEnd": 0.72 },
+        "bottomLayer": { "color": "sys.light.primaryContainer", "fadeStart": 0.26, "fadeEnd": 1.0 }
+      },
+      "screenBackdropDark": {
+        "base": "sys.dark.surface",
+        "overlayOpacity": 0.5,
+        "topLayer": { "color": "sys.dark.primaryContainer", "fadeStart": 0.0, "fadeEnd": 0.72 },
+        "bottomLayer": { "color": "sys.dark.inverseOnSurface", "fadeStart": 0.26, "fadeEnd": 1.0 }
+      }
+    },
+    "surfaceElevationOverlayOpacity": {
+      "level1": 0.05,
+      "level2": 0.08,
+      "level3": 0.11,
+      "level4": 0.12,
+      "level5": 0.14
+    },
+    "stateLayerOpacity": {
+      "hover": 0.08,
+      "focus": 0.12,
+      "pressed": 0.12,
+      "dragged": 0.16,
+      "disabledContainer": 0.12,
+      "disabledContent": 0.38
+    }
+  },
+  "typography": {
+    "fontFamily": "Roboto, system-ui, -apple-system, sans-serif",
+    "scale": {
+      "displayLarge": { "weight": 400, "size": 57, "lineHeight": 64, "letterSpacing": -0.25 },
+      "displayMedium": { "weight": 400, "size": 45, "lineHeight": 52, "letterSpacing": 0 },
+      "displaySmall": { "weight": 400, "size": 36, "lineHeight": 44, "letterSpacing": 0 },
+      "headlineLarge": { "weight": 400, "size": 32, "lineHeight": 40, "letterSpacing": 0 },
+      "headlineMedium": { "weight": 400, "size": 28, "lineHeight": 36, "letterSpacing": 0 },
+      "headlineSmall": { "weight": 400, "size": 24, "lineHeight": 32, "letterSpacing": 0 },
+      "titleLarge": { "weight": 700, "size": 22, "lineHeight": 28, "letterSpacing": 0 },
+      "titleMedium": { "weight": 700, "size": 16, "lineHeight": 24, "letterSpacing": 0.15 },
+      "titleSmall": { "weight": 500, "size": 14, "lineHeight": 20, "letterSpacing": 0.1 },
+      "bodyLarge": { "weight": 400, "size": 16, "lineHeight": 24, "letterSpacing": 0.5 },
+      "bodyMedium": { "weight": 400, "size": 14, "lineHeight": 20, "letterSpacing": 0.25 },
+      "bodySmall": { "weight": 400, "size": 12, "lineHeight": 16, "letterSpacing": 0.4 },
+      "labelLarge": { "weight": 700, "size": 14, "lineHeight": 20, "letterSpacing": 0.1 },
+      "labelMedium": { "weight": 700, "size": 12, "lineHeight": 16, "letterSpacing": 0.5 },
+      "labelSmall": { "weight": 700, "size": 11, "lineHeight": 16, "letterSpacing": 0.5 }
+    }
+  },
+  "shape": {
+    "radius": {
+      "extraSmall": 4,
+      "small": 8,
+      "medium": 16,
+      "large": 24,
+      "extraLarge": 28,
+      "pill": 100
+    }
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "minTouchTarget": 48
+  },
+  "breakpoints": {
+    "extraSmall": { "min": 0, "max": 599, "columns": 4, "margin": 16, "gutter": 16, "navigation": "bottomBar" },
+    "small": { "min": 600, "max": 904, "columns": 8, "margin": 32, "gutter": 16, "navigation": "navigationRail", "railWidth": 80 },
+    "medium": { "min": 905, "max": 1239, "columns": 12, "margin": 32, "gutter": 12, "navigation": "navigationRail", "railWidth": 80 },
+    "mediumLarge": { "min": 1240, "max": 1439, "columns": 12, "margin": 200, "gutter": 24, "navigation": "navigationRail", "railWidth": 80 },
+    "large": { "min": 1440, "max": null, "columns": 12, "margin": 28, "gutter": 24, "navigation": "permanentDrawer", "drawerWidth": 256, "maxContentWidth": 1080 }
+  }
+}
