@@ -25,10 +25,17 @@ SOFTWARE.
 Third-Party Attribution:
 
 Design system tokens, component anatomy, typography overrides, and layout
-specifications documented in this skill are derived from Google's "Now in
-Android Case Study" Figma Community file (CC BY 4.0):
-https://www.figma.com/community/file/1164313362327941158/now-in-android-case-study
+specifications documented in this skill are adapted into Agent Skill Markdown
+instructions, JSON design tokens, and Jetpack Compose templates from Google's
+"Now in Android Case Study" Figma Community file, licensed under Creative
+Commons Attribution 4.0 International (CC BY 4.0):
+- Source: https://www.figma.com/community/file/1164313362327941158/now-in-android-case-study
+- License: https://creativecommons.org/licenses/by/4.0/
 
-Companion reference patterns are inspired by Google's open-source "Now in
-Android" app (Apache License 2.0):
-https://github.com/android/nowinandroid
+Companion reference patterns are informed by Google's open-source "Now in
+Android" app, licensed under the Apache License 2.0:
+- Source: https://github.com/android/nowinandroid
+- License: https://www.apache.org/licenses/LICENSE-2.0
+
+This project is an independent community skill and is not affiliated with,
+sponsored by, or endorsed by Google LLC.

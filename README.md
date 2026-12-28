@@ -81,9 +81,12 @@ Once installed, try prompts like:
 
 - Skill instructions, documentation, and templates in this repository are
   licensed under the **MIT License** (see [LICENSE](./LICENSE)).
-- Design system specifications, color guidance, and layout patterns are derived
-  from Google's [Now in Android Case Study](https://www.figma.com/community/file/1164313362327941158/now-in-android-case-study)
-  (licensed under **CC BY 4.0**) and informed by the open-source
+- Design system specifications, color guidance, and layout patterns are adapted
+  into Agent Skill guidance, JSON tokens, and Compose templates from Google's
+  [Now in Android Case Study](https://www.figma.com/community/file/1164313362327941158/now-in-android-case-study)
+  (licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and
+  informed by the open-source
   [android/nowinandroid](https://github.com/android/nowinandroid) project
-  (**Apache 2.0**). This project is an independent community skill and is not
-  affiliated with or endorsed by Google.
+  ([Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)). This project is
+  an independent community skill and is not affiliated with or endorsed by
+  Google.
