@@ -37,7 +37,7 @@ production customizations that elevate a Material You interface:
 Works across Antigravity, Claude Code, Cursor, Codex, and Gemini CLI:
 
 ```bash
-npx skills add <your-github-username>/MaterialYouSkillbyAIPOS
+npx skills add gininaba/material-you-blueprint
 ```
 
 ### Option 2: Manual Install (Antigravity / Project-Local)
@@ -51,7 +51,7 @@ Copy `skills/material-you-blueprint` into either:
 ## Repository Structure
 
 ```text
-MaterialYouSkillbyAIPOS/
+material-you-blueprint/
 ├── README.md
 ├── LICENSE
 └── skills/
