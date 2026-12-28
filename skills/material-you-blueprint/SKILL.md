@@ -111,6 +111,25 @@ directly:
 
 ---
 
+## Pairing with Generic `material-3` Skills
+
+`material-you-blueprint` is designed to layer cleanly on top of a general
+Material Design 3 skill (such as `material-3`). When both skills are active:
+
+- **`material-you-blueprint` takes precedence** for visual identity and
+  intentional overrides: altered neutral surfaces, dual-layer gradient
+  backdrops, neutral high-contrast buttons (`inverseSurface` / `onBackground`),
+  Light (`primaryContainer`) → Dark (`primary`) selection token shifts, `24dp`
+  feed cards, bold `titleLarge`/`titleMedium`/`label*` typography weights, and
+  5-tier adaptive feed/List-Detail layouts.
+- **`material-3` takes precedence** for everything outside this blueprint:
+  general M3 components not customized here (text fields, bottom sheets, date
+  and time pickers, snackbars, FABs, sliders), M3 Expressive spring motion
+  physics, newer `surfaceContainer*` elevation roles, and broad accessibility
+  guidance.
+
+---
+
 ## Verification Checklist & Anti-Patterns
 
 Before considering a screen complete, verify:

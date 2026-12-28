@@ -27,6 +27,11 @@ production customizations that elevate a Material You interface:
   templates for 3-density `24dp` stacked feed cards, `40dp` circular bookmark/follow
   toggles, topic tags/chips/list items, slimmer `48×24dp` switches, `28dp` modal
   dialogs, `0–1440+dp` grids, List-Detail panes, and non-blocking inline onboarding.
+- **Pairs Cleanly with `material-3`:** Includes explicit precedence rules so
+  agents use `material-you-blueprint` for custom visual identity, buttons,
+  cards, gradients, and selection tokens while delegating motion physics and
+  standard M3 components (text fields, bottom sheets, pickers, snackbars, FABs)
+  to a general `material-3` skill.
 
 ---
 
